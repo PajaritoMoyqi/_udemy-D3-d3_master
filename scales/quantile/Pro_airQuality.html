@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="Pro_airQuality.css">
+</head>
+<body>
+
+  <div id="container">
+    <div id="header">
+      <h2>Air Quality Check</h2>
+    </div>
+    
+    <hr>
+
+    <div id="input">
+      <p>enter a value >=0</p>
+      <hr>
+      <p>value of > 179 means that you need to leave that place!!!</p>
+      <hr>
+      <p>value is particulate matter in &micro;g/m<sup>3</sup></p>
+      <input type="text">
+      <button>GO</button>
+    </div>
+    <hr>
+    <div id="output">
+      <svg>
+        <rect></rect>
+      </svg>
+      <p></p>
+    </div>
+  </div>
+  
+  <script src="/d3_min_lib/d3.min.js"></script>
+  <script src="Pro_airQuality.js"></script>
+</body>
+</html>
