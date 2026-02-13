@@ -1,0 +1,16 @@
+line {
+  stroke: black;
+}
+
+.gray {
+  stroke: darkgreen;
+}
+.stroke-width {
+  stroke-width: 13px;
+}
+.stroke-opacity {
+  stroke-opacity: 0.5;
+}
+.dasharray{
+  stroke-dasharray: 10 10;
+}
