@@ -1,0 +1,9 @@
+line {
+  stroke: black;
+}
+rect {
+  fill: teal;
+}
+text.name {
+  fill: white;
+}

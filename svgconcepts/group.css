@@ -1,0 +1,7 @@
+.rect2 {
+  fill:black;
+}
+g {
+  fill:crimson;
+  transform: rotate(20deg);
+}
