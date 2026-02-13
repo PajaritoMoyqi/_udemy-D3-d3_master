@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="Pro_coloring_elements.css">
+</head>
+<body>
+  <div id="title">
+    <h1>Coloring Elements</h1>
+  </div>
+  
+  <div class="buttons">
+    <button type="submit" value="select">select</button>
+    <button type="submit" value="selectAll">selectAll</button>
+    <button type="submit" value="filterOdd">filterOdd</button>
+    <button type="submit" value="filterEven">filterEven</button>
+  </div>
+  <div class="circles">
+    <svg width='400' height='100'>
+      <circle class="circle" cx="50" cy="50" r="50"></circle>
+      <circle class="circle" cx="150" cy="50" r="50"></circle>
+      <circle class="circle" cx="250" cy="50" r="50"></circle>
+      <circle class="circle" cx="350" cy="50" r="50"></circle>
+    </svg>  
+  </div>
+  <div class="squares">
+    <svg width='400' height='100'>
+      <rect class="square" width="90" height="90" x="5" y="5"></rect>
+      <rect class="square" width="90" height="90" x="105" y="5"></rect>
+      <rect class="square" width="90" height="90" x="205" y="5"></rect>
+      <rect class="square" width="90" height="90" x="305" y="5"></rect>
+    </svg>  
+  </div>
+  <div class="rects">
+    <svg width='400' height='100'>
+      <rect class="rect" width="400" height="20" x="0" y="0"></rect>
+      <rect class="rect" width="400" height="20" x="0" y="25"></rect>
+      <rect class="rect" width="400" height="20" x="0" y="50"></rect>
+      <rect class="rect" width="400" height="20" x="0" y="75"></rect>
+    </svg>
+  </div>
+  <div id="output">
+    <h3></h3>
+  </div>
+
+
+  <script src="../../d3_min_lib/d3.min.js"></script>
+  <script src="./Pro_coloring_elements.js"></script>
+</body>
+</html>
